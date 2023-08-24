@@ -1,2 +1,5 @@
 Los integrantes de nuestro equipo:
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.freepik.es%2Fvector-premium%2Ficono-dibujos-animados-hombre-persona-gente-avatar-tema-humano-diseno-colorido-ilustracion-vectorial_2322148.htm&psig=AOvVaw3KUHKDu43prEGg7NYvjaO7&ust=1692973319554000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCKiguZy_9YADFQAAAAAdAAAAABAE)
+ Fabiana Acuña López 
+
+Fandry Lizeth Bernal Guiza
+Nestor 
