@@ -15,7 +15,7 @@ Mi nombre es Fandry Lizeth Bernal soy de Barbosa, Santander, tengo 20 años, act
 
 <img title=":)" alt=":)t" src="https://github.com/FelineSeven/ByteBusters/blob/9a9d50b1939726a4a9de3ca0ede79ebba428e62a/Nestor%20Clavijo.jpg" width=300 >
 
-Soy de Bucaramanga, Santander, tengo 20 años, actualmente curso sexto semestre de ingeniería de sistemas en la Universidad Industrial de Santander, en la carrera mis principales intereses son el área de investigación en temas sobre desarrollo y seguridad informática, en mis tiempos libres me gusta hacer deporte y compartir tiempo de calidad con mi familia y amigos.
+Mi nombre es Nestor Javier Clavijo Hernández soy de Bucaramanga, Santander, tengo 20 años, actualmente curso sexto semestre de ingeniería de sistemas en la Universidad Industrial de Santander, en la carrera mis principales intereses son el área de investigación en temas sobre desarrollo y seguridad informática, en mis tiempos libres me gusta hacer deporte y compartir tiempo de calidad con mi familia y amigos.
 ## Andres Felipe Escalante Portilla
 
 <img title=":)" alt=":)t" src="https://github.com/FelineSeven/ByteBusters/blob/f3e56c425d77324fe74da7f9489ef98b32b3541e/Andres%20Escalante.jpg" width=300 >
