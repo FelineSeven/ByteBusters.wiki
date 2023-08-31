@@ -9,7 +9,7 @@
 
 <img title=":)" alt=":)t" src="https://github.com/FelineSeven/ByteBusters/blob/e15fff41f060be054d8a2ad87c98d36693c740a1/Fandry%20Bernal.jpg" width=300 >
 
- #Soy de Barbosa, Santander, tengo 20 años, actualmente curso sexto semestre de ingeniería de sistemas en la UIS, me apasiona las diferentes areas en la que se desempeña mi carrera, me gusta aprender cosas nuevas, tengo cierto interés por la innovación y el desarrollo web, en mis tiempos libres me gusta jugar futbol y juegos de mesa con mi familia y amigos.
+ #Soy de Barbosa, Santander, tengo 20 años, actualmente curso sexto semestre de ingeniería de sistemas en la Universidad Industrial de Santander, me apasiona las diferentes areas en la que se desempeña mi carrera, me gusta aprender cosas nuevas, tengo cierto interés por la innovación y el desarrollo web, en mis tiempos libres me gusta jugar futbol y juegos de mesa con mi familia y amigos.
 
 ## Nestor Javier Clavijo Hernández
 
