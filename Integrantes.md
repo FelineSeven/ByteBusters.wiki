@@ -7,7 +7,7 @@
 
 ## Fandry Lizeth Bernal
 
-<img title=":)" alt=":)t" src="https://www.dzoom.org.es/wp-content/uploads/2020/02/portada-foto-perfil-redes-sociales-consejos-810x540.jpg" width=300 >
+<img title=":)" alt=":)t" src="https://github.com/FelineSeven/ByteBusters/blob/e15fff41f060be054d8a2ad87c98d36693c740a1/Fandry%20Bernal.jpg" width=300 >
  
 ## Nestor Javier Clavijo Hernández
 
