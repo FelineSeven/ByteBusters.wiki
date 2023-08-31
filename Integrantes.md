@@ -7,20 +7,15 @@
 <img title=":)" alt=":)t" src="https://www.dzoom.org.es/wp-content/uploads/2020/02/portada-foto-perfil-redes-sociales-consejos-810x540.jpg" width=300 >
 
 
-+ Fandry 
-+ Nestor
+## Fandry Lizeth Bernal
+
+<img title=":)" alt=":)t" src="https://www.dzoom.org.es/wp-content/uploads/2020/02/portada-foto-perfil-redes-sociales-consejos-810x540.jpg" width=300 >
+ 
+## Nestor Javier Clavijo Hernández
+
+<img title=":)" alt=":)t" src="https://www.dzoom.org.es/wp-content/uploads/2020/02/portada-foto-perfil-redes-sociales-consejos-810x540.jpg" width=300 >
+
 ## Andres Felipe Escalante Portilla
 
-aguacate
+<img title=":)" alt=":)t" src="https://www.dzoom.org.es/wp-content/uploads/2020/02/portada-foto-perfil-redes-sociales-consejos-810x540.jpg" width=300 >
 
-`jnjknjkl`
-
-```python
-print("hello world!")
-```
-
-Inline $\sum _{i=1}^{n} x_i$
-
-$$
-\sum _{i=1}^{n} x_i
-$$
