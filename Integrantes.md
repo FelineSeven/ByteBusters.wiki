@@ -8,7 +8,7 @@
 ## Fandry Lizeth Bernal
 
 <img title=":)" alt=":)t" src="https://github.com/FelineSeven/ByteBusters/blob/e15fff41f060be054d8a2ad87c98d36693c740a1/Fandry%20Bernal.jpg" width=300 >
- 
+ #Soy de Barbosa, Santander, tengo 20 años, actualmente curso sexto semestre de ingeniería de sistemas en la UIS 
 ## Nestor Javier Clavijo Hernández
 
 <img title=":)" alt=":)t" src="https://github.com/FelineSeven/ByteBusters/blob/9a9d50b1939726a4a9de3ca0ede79ebba428e62a/Nestor%20Clavijo.jpg" width=300 >
