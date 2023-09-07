@@ -1,1 +1,0 @@
-## [Practica 1: Introduccion compuertas](https://github.com/FelineSeven/Practica_1_Introduccion_Compuertas)
