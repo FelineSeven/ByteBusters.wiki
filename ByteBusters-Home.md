@@ -1,8 +1,7 @@
 # ByteBusters 
 
-
-## Conoce los integrantes que forman parte de nuestro equipo: 
-## [Sobre nosotros](https://github.com/FelineSeven/ByteBusters/wiki/Integrantes)
+Conoce los integrantes que forman parte de nuestro equipo:
+[Sobre nosotros](https://github.com/FelineSeven/ByteBusters/wiki/Integrantes)
 
 ### A continuación, encontrará las prácticas realizadas a lo largo de la asignatura:
 
