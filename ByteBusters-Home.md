@@ -10,3 +10,4 @@ A continuación, encontrará las prácticas realizadas a lo largo de la asignatu
 ## [Practica 2: Aritmetica Booleana y Memoria](https://github.com/FelineSeven/ByteBusters/tree/main/Practica_2_Aritmetica_Booleana_y_Memoria)
 
 ## [Practica 3: Lenguaje Maquina y Arquitectura Computador](https://github.com/FelineSeven/ByteBusters/tree/main/Practica_3_Lenguaje_Maquina_Arquitectura_Computador)
+## [Practica 4: El Ensamblador](https://github.com/FelineSeven/ByteBusters/tree/main/Practica_4_Ensamblador)
