@@ -11,3 +11,4 @@ A continuación, encontrará las prácticas realizadas a lo largo de la asignatu
 
 ## [Practica 3: Lenguaje Maquina y Arquitectura Computador](https://github.com/FelineSeven/ByteBusters/tree/main/Practica_3_Lenguaje_Maquina_Arquitectura_Computador)
 ## [Practica 4: El Ensamblador](https://github.com/FelineSeven/ByteBusters/tree/main/Practica_4_Ensamblador)
+## [Practica 5: Máquina Virtual](https://github.com/FelineSeven/ByteBusters/tree/main/Practica_5_Maquina_Virtual)
