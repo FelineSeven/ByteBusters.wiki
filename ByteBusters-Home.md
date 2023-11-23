@@ -20,5 +20,5 @@ En el siguiente cuadro encontrará los videos de cada estudiante correspondiente
 |----------- | :---------------: |
 | Fabiana Acuña López | [Enlace]() |
 | Fandry Lizeth Bernal | [Enlace]() |
-| Nestor Javier Clavijo | [Enlace]() |
-| Andres Felipe Escalante| [Enlace]() |
+| Nestor Javier Clavijo | [Enlace](https://www.youtube.com/watch?v=8PmKNH3XSec) |
+| Andres Felipe Escalante| [Enlace](https://youtu.be/nkQmERb8FT0) |
