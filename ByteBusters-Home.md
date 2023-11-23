@@ -18,7 +18,7 @@ A continuación, encontrará las prácticas realizadas a lo largo de la asignatu
 En el siguiente cuadro encontrará los videos de cada estudiante correspondiente al desarrollo de la práctica:
 | Estudiante | Enlace al vídeo |
 |----------- | :---------------: |
-| Fabiana Acuña López | [Enlace]() |
-| Fandry Lizeth Bernal | [Enlace]() |
+| Fabiana Acuña López | [Enlace](https://youtu.be/n_bRXxvJ6sg?si=nDIXXlleVwkLVeZH) |
+| Fandry Lizeth Bernal | [Enlace](https://youtu.be/EyiZai9fvBw?feature=shared) |
 | Nestor Javier Clavijo | [Enlace](https://www.youtube.com/watch?v=8PmKNH3XSec) |
 | Andres Felipe Escalante| [Enlace](https://youtu.be/nkQmERb8FT0) |
