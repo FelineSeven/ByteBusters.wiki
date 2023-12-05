@@ -22,3 +22,5 @@ En el siguiente cuadro encontrará los videos de cada estudiante correspondiente
 | Fandry Lizeth Bernal | [Enlace](https://youtu.be/EyiZai9fvBw?feature=shared) |
 | Nestor Javier Clavijo | [Enlace](https://www.youtube.com/watch?v=8PmKNH3XSec) |
 | Andres Felipe Escalante| [Enlace](https://youtu.be/nkQmERb8FT0) |
+
+## Proyecto Final: Presentación Proyecto Vehículos Autónomos con Nvidia Jetson Nano 
