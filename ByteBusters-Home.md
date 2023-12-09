@@ -24,4 +24,4 @@ En el siguiente cuadro encontrará los videos de cada estudiante correspondiente
 | Andres Felipe Escalante| [Enlace](https://youtu.be/nkQmERb8FT0) |
 
 ## Proyecto Final: Presentación Proyecto Vehículos Autónomos con Nvidia Jetson Nano 
-[Vehículos Autónomos con Nvidia Jetson Nano - Proyecto Final (Arquitectura de Computadores)] (https://www.youtube.com/watch?v=rJUMngjDy7I&ab_channel=FabianaAcu%C3%B1a)
+[Vehículos Autónomos con Nvidia Jetson Nano - Proyecto Final (Arquitectura de Computadores)](https://www.youtube.com/watch?v=rJUMngjDy7I&ab_channel=FabianaAcu%C3%B1a)
